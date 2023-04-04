@@ -1,0 +1,1 @@
+This lesson was a brief introduction into php arrays.

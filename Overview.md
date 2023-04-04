@@ -1,0 +1,1 @@
+Welcome to the Udemy-WordPress-Theme wiki! Here is where I will create notes from the various lessons of the course. I (re)started this course on April 3, 2023 after figuring out how to get my revelant WordPress files onto Github on April 2, 2023.

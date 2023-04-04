@@ -1,1 +1,1 @@
-This lesson was a brief introduction into php arrays.
+This lesson was a brief introduction into php arrays, and the while loop. While loop is used in this course because that is what WordPress uses to loop over content.

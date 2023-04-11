@@ -1,6 +1,6 @@
 The global headers and footers for a theme are controlled by two files in the theme folder: header.php & footer.php. These two sections can be inserted into the website by calling their corresponding functions: get_header(); AND get_footer();
 
-Loading CSS in WordPress
+## Loading CSS in WordPress
 
 In the header.php file in the HTML Head section, you'll need to include the function wp_head();. This gives WordPress the final say as to what goes into the head section of the HTML.
 
@@ -8,7 +8,7 @@ In the header.php file in the HTML Head section, you'll need to include the func
 
 At this point, it is also necessary that you create a file called functions.php in the theme's folder. In this file you add the action to load the style sheet via the add_action();
 
-Add_action(); This function is looking for 2 arguments. The first is a specific WordPress hook, the second is the function that you create. You could also look at the function like this: 
+### Add_action(); This function is looking for 2 arguments. The first is a specific WordPress hook, the second is the function that you create. You could also look at the function like this: 
 
 add_action('at this particular moment/WordPress hook', 'do this/run this function')
 

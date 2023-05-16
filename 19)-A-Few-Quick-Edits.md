@@ -14,3 +14,6 @@ This is how those additions appear in the text editor:
 When the pages is inspected in Google Chrome, this is the result:
 
 <img width="500" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/bbfadfed-096e-4f71-b5f3-df823a182918">
+
+<img width="500" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/0dbbec0f-d4a6-4120-9533-000b32a534ff">
+

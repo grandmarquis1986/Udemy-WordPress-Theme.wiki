@@ -5,6 +5,7 @@ This lesson is just a follow along and make updates lesson. It doesn't really te
 <meta charset="<?php bloginfo('charset'); ?>">
 <body <?php body_class(); ?>>
 
+This is how those additions appear in the text editor:
 
 <img width="500" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/2c1dfbcb-fbbb-43e5-9ec4-95c9375f369a">
 

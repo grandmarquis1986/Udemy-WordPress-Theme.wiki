@@ -1,12 +1,11 @@
 This lesson is just a follow along and make updates lesson. It doesn't really teach anything. Updates are to the header.php file. The following additions to the code are made:
 
-meta name="viewport" content="width=device-width, initial-scale=1"
+<img width="400" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/b786a7a5-cd5e-4a14-b955-4ad25b9702d3">
 
-html <?php language_attributes(); ?> 
-
-meta charset="<?php bloginfo('charset'); ?>"
-
-body <?php body_class(); ?>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<html <?php language_attributes(); ?> >
+<meta charset="<?php bloginfo('charset'); ?>">
+<body <?php body_class(); ?>>
 
 This is how those additions appear in the text editor:
 

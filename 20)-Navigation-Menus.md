@@ -27,11 +27,14 @@ This is how the changes are reflected in the admin area:
 
 From there, edit the menu to your liking in the admin area:
 
-<img width="600" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/c1aee3dc-349a-4c27-9855-ad2d174f9002">
+<img width="900" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/9017eb88-6cc6-49a1-8bf1-82ad54893481">
 
 Once the menus have been adjusted in the admin area, the changes are reflected on the website:
 
 <img width="300" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/cae1d0e4-a18b-4690-8867-454ae4d60361">
+
+A special note about creating Menus in the admin area... When a person is on a particular page, the page in the menu will be highlighted in yellow.
+As the 'current-menu-item'. If you are creating menus in HTML then this feature will have to be added manually.
 
 
 

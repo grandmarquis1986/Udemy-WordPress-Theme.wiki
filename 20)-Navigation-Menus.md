@@ -15,6 +15,23 @@ Notice that this function takes an array of arguments.
 
 This is the change reflected in the theme:
 
-
 <img width="500" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/d5c32769-5aa4-4323-9d56-fcf7f2d1e5da">
+
+The following code creates new menus in the admin area of the website:
+
+<img width="600" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/e62e70ce-6a94-4e24-9c17-660716911a02">
+
+This is how the changes are reflected in the admin area: 
+
+<img width="600" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/edda9bfb-c9bb-49c2-9dfd-70093ab4d33a">
+
+From there, edit the menu to your liking in the admin area:
+
+<img width="600" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/c1aee3dc-349a-4c27-9855-ad2d174f9002">
+
+Once the menus have been adjusted in the admin area, the changes are reflected on the website:
+
+<img width="300" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/cae1d0e4-a18b-4690-8867-454ae4d60361">
+
+
 

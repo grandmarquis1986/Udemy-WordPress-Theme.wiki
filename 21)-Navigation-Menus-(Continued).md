@@ -1,0 +1,1 @@
+This lesson covers how to have the page you are on highlighted in yellow on the menu. Again, this functionality is automatically included in WordPress when using the dynamic menus (see Lesson 21). However, it must be added manually if the menus are hardcoded in HTML.

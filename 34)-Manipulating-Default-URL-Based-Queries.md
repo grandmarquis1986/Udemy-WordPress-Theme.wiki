@@ -8,6 +8,7 @@ In the image below, the if statement is checking for 3 conditions: <br><br>
 <br>
 This if statement ensures that it ONLY runs on our intended URL (https://fictionaluniversity2023.local/events/).
 <br>
+See Lesson 33 for specifics or the rest of code as this code was copied and pasted from work done in that lesson.
 <br>
 <img width="1200" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/f15d564e-973e-481a-a4d5-4e9889e0cd65">
 <br>

@@ -23,3 +23,7 @@ Next we wanted to change how the information was displayed. We wanted the inform
 <br>
 <br>
 Next, in the Admin area we created a new custom field called Related Program.
+<br>
+<br>
+<img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/9a0a4f42-ef61-4bb4-8b1d-3e4b99aeccb2">
+

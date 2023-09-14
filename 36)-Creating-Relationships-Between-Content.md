@@ -25,5 +25,26 @@ Next we wanted to change how the information was displayed. We wanted the inform
 Next, in the Admin area we created a new custom field called Related Program.
 <br>
 <br>
+<img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/4ed0f2fd-d472-4e3e-a54e-94786056ed0c">
+<br>
+<br>
+And we set it only to display in the post type of Event.
+<br>
+<br>
+<img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/16f2337f-b106-4879-9f00-6329663b7f18">
+<br>
+<br>
+Next, within the event you can relate it to different Programs.
+<br>
+<br>
+<img width="900" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/1c76b0f5-ba74-4229-aa6a-e3f0764af93b">
+<br>
+<br>
+Finally, beginning with line 44 lines were added to the code to filter the results. If (line 48) there were values in the database field of related_programs, the the foreach (line 54) loop would display each of them. If there were no values in the database field of related_programs, then no related programs info would appear at the bottom of the page.
+<br>
+<br>
+<img width="900" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/cd2bbf26-c6d1-4c2c-b56f-100c3acfd8c1">
+<br>
+<br>
 <img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/9a0a4f42-ef61-4bb4-8b1d-3e4b99aeccb2">
 

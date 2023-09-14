@@ -34,4 +34,18 @@ For example, if you had array of (12,120,812,1250) it would be stored in the dat
 <br>
 <br>
 <img width="400" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/a5cdd5c5-d402-4f5a-986d-48700b31153f">
+<br>
+<br>
+Now we can see the relationship an event has to a program(s):
+<br>
+<br>
+<img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/d9958fc4-37d6-4946-8d18-da3825dee7fa">
+<br>
+<br>
+And we can also see the relationship programs have to events:
+<br>
+<br>
+<img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/d010b6e2-23a0-4086-8eee-a593f2dd4a88">
+
+
 

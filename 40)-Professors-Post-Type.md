@@ -1,0 +1,1 @@
+In this lesson we create a new post type called Professors, and using Advanced Custom Fields (ACF) we learn about altering uploaded images from the WordPress defaults.

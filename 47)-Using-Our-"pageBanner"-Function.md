@@ -1,0 +1,1 @@
+In this lesson we simply updated all the template files to use the function pageBanner rather than having so much duplicate code.

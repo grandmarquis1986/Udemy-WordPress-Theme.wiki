@@ -1,0 +1,1 @@
+This lesson goes through importing a WordPress site to your dev environment.

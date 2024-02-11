@@ -1,0 +1,1 @@
+In this lesson we finisehd setting up the campus post type by creating an archive-campus.php file. We also went through getting the Google Map working via the API.

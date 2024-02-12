@@ -1,0 +1,1 @@
+In this lesson we finished up working on the getting the campuses page created. We also created a Advanced Custom  Field were we related programs to specific campuses. Then we got those programs to display on the campus page, and we also got the campus(es) to display on the individual program page.

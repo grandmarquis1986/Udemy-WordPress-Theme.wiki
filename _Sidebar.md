@@ -9,11 +9,11 @@
 </details>
 
 <details>
-  <summary><b>Seciont 3 (Lessons 6-9): First Coding Steps: PHP</b></summary>
+  <summary><b>Section 3 (Lessons 6-9): First Coding Steps: PHP</b></summary>
   <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/07)-Creating-a-New-Theme">07) Creating a New Theme</a>
   <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/08)-PHP-Functions">08) PHP Functions</a>
   <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/09)-PHP-Arrays">09) PHP Arrays</a>
-  <i>***There are no notes for Lesson 6***</i>
+  <br><i>***There are no notes for Lesson 6***</i>
 </details>
 
 <details><summary></summary></details>

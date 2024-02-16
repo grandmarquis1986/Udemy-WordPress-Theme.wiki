@@ -4,7 +4,7 @@
 </details>
 
 <details>
-  <summary><b>Seciont 2 (Lessons 2-5): Getting Started</b></summary>
+  <summary><b>Section 2 (Lessons 2-5): Getting Started</b></summary>
   <i>***There are no notes for this section***</i>
 </details>
 

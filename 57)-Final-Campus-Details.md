@@ -14,19 +14,3 @@ Then we edited the program query to look for campuses.
 <br>
 <br>
 <img width="800" alt="image" src="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/assets/57111201/97dc2af6-ebb8-46a1-8dd6-c408a4524d29">
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>

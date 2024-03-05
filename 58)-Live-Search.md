@@ -1,3 +1,4 @@
+In this lesson we begin implementing the live search feature.
 <br>
 <br>
 <br>

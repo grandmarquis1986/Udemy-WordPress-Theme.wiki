@@ -35,3 +35,12 @@
   <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/21)-Navigation-Menus-(Continued)">21) Navigation Menus (Continued)</a>
 </details>
 
+<details>
+  <summary><b>Section 6 (Lessons 22-26): Pages</b></summary>
+  <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/22)-Blog-Listing-Page-(index.php-vs-front-page.php)">22) Blog Listing Page</a>
+  <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/23)-Blog-Continued">23) Blog Continued</a>
+  <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/24)-Archive.php">24) Archive.php</a>
+  <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/25)-Custom-Queries">25) Custom Queries</a>
+  <br><a href="https://github.com/grandmarquis1986/Udemy-WordPress-Theme/wiki/26)-Blog:-A-Few-Quick-Edits-&-Improvements">26) Blog: A Few Quick Edits & Improvements</a>
+</details>
+
